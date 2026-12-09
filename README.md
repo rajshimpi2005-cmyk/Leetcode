@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0509-fibonacci-number) |
 ## Linked List
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0509-fibonacci-number) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0509-fibonacci-number) |
 ## Database
 |  |
