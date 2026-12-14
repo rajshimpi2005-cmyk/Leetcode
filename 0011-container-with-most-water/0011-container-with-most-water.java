@@ -12,7 +12,7 @@ class Solution {
             Maxarea = Math.max(Maxarea, Area); 
 
             if(height[left] < height[right]){
-                                        left++;
+                left++;
             }
             else{
                 right--;
