@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0229-majority-element-ii](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0507-perfect-number) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0008-string-to-integer-atoi) |
+| [0013-roman-to-integer](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
