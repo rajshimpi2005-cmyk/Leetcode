@@ -12,7 +12,7 @@ class Solution {
             return "";
         }
         int j = 0;
-        while(j <= inx && num.charAt(j)== 48){
+        while( num.charAt(j)== 48){
             j++;
         }
 
