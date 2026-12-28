@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0567-permutation-in-string) |
 ## Two Pointers
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0796-rotate-string) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0242-valid-anagram) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0747-largest-number-at-least-twice-of-others) |
 ## Heap (Priority Queue)
 |  |
