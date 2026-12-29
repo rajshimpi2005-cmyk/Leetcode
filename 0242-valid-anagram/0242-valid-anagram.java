@@ -3,14 +3,24 @@ class Solution {
         if(s.length() != t.length()){
             return false;   
         }
-        
-        char[] sArray = s.toCharArray();
-        char[] tArray = t.toCharArray();
+        int hash[] = new int[26];
 
-        Arrays.sort(sArray);
-        Arrays.sort(tArray);
+        for(char c : s.toCharArray()){
+            hash[c-'a']++;
+            
+        }
+       
+       for(char c : t.toCharArray()){
+            hash[c-'a']--;
+            
+        }
 
-        return Arrays.equals(sArray ,tArray);
+        for(int i= 0; i<26 ; i++){
+            if(hash[i] != 0){
+                return false;
+            }
+        }
+        return true;
         
     }
 }
