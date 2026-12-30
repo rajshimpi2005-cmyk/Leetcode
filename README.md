@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0867-transpose-matrix) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2643-row-with-maximum-ones](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/2643-row-with-maximum-ones) |
 ## Hash Table
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/1513-number-of-substrings-with-only-1s) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1768-merge-strings-alternately](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/1768-merge-strings-alternately) |
 | [1903-largest-odd-number-in-string](https://github.com/rajshimpi2005-cmyk/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## Sliding Window
