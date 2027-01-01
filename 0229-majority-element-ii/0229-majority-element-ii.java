@@ -1,40 +1,46 @@
 class Solution {
     public List<Integer> majorityElement(int[] nums) {
-      int ele1=0;
-      int ele2=0;
-      int cnt1=0;
-      int cnt2=0;
+      int n = nums.length;
+        int count1 = 0 , count2 = 0;
+        int ele1 = 0;
+        int ele2 = 0;
 
-      List<Integer>ans =new ArrayList<>();
+        for(int i = 0; i<n ;i++){
+            if(count1 == 0 && ele2 != nums[i]){
+                count1 =1;
+                ele1 = nums[i];
+            }
+            else if(count2 == 0 && ele1 != nums[i]){
+                count2 = 1;
+                ele2 = nums[i];
+            }
+            else if(ele1 == nums[i]) count1 ++;
+            else if(ele2 == nums[i]) count2 ++;
 
-      for(int it : nums){
-        if(it==ele1) cnt1++;
-        else if(it==ele2) cnt2++;
-        else if(cnt1==0){
-            ele1=it;
-            cnt1++;
+            else{
+                count1--;
+                count2--;
+            }
+                
+            
         }
-        else if(cnt2==0){
-             ele2=it;
-             cnt2++;
+        ArrayList <Integer> arr = new ArrayList<>();
+        count1 = 0 ;
+        count2 = 0 ;
+        for(int i = 0 ;i<n ; i++){
+            if(ele1 == nums[i]){
+                count1 ++;
+            }
+            else if(ele2 == nums[i]){
+                count2++;
+            }
+            
         }
-        else{
-            cnt1--;
-            cnt2--;
-        }
-      }
-    //   verify
-    cnt1=0;
-    cnt2=0;
-    for(int it:nums){
-        if(it==ele1) cnt1++;
-        else if(it==ele2) cnt2++;
-    }
-    if(cnt1>(nums.length/3)) ans.add(ele1);
-
-    if(cnt2>(nums.length/3)) ans.add(ele2);
-
-    return ans;
+        if(count1 > (n/3)) arr.add(ele1);
+        if(count2 > (n/3)) arr.add(ele2);
+        
+        return arr;
+        
     }
 
 }
